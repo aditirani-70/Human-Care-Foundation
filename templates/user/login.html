@@ -1,0 +1,64 @@
+{% extends 'base.html'%}
+{% load static %}
+{% block childpage %}
+
+
+
+    <div class="row">
+        <div class="col-sm-3"></div>
+        <div class="col-sm-6 mt-3 text-center">
+    <h2 class="text-dark">LifeSaving <b class="text-warning">NGO</b></h2></br>
+    <h3 class="text-dark">Welcome to <b class="text-warning">Our NGO</b></h3>
+            <p class="ps-4 text-dark fs-3">It's Our Plesure That You Are Joining Us</p>
+         </div>
+        </div>
+    <div class="row">
+        <div class="col-sm-3"></div>
+        <div class="col-sm-6 bg-mycolor">
+            <img src="{% static 'images/23.jpg'%}" max-height="200px;" width="650px;" class="py-5"/>
+        </div>
+
+</div>
+<div class="row">
+    <div class="col-sm-3"></div>
+    <div class="col-sm-6 m-3 bg-light py-2">
+        <p class="fs-3 text-center mt-2 fw-bolder">Login Here</p>
+        <form method="post">
+            <label class="w-45">
+                 Name: 
+        <input type="text" class="form-control" required placeholder="Enter your full name"/>
+            </label>
+            
+           
+<label class="w-45">
+     Email: 
+        <input type="email" class="form-control" placeholder="Enter your email"/>
+</label>
+           <label>
+            Phone :
+        <input type="number" class="form-control" placeholder="Enter your number"/>
+           </label>
+            <label class="w-100">
+               Address :
+        <textarea class="form-control" placeholder="Enter your address"></textarea> 
+            </label>
+            
+            <label class="w:50">
+               PinCode :
+        <input type="number"class="form-control"  placeholder="Enter your pincode"/> 
+            </label>
+            <label>
+               Occupation :
+        <input type="text" class="form-control" placeholder="Enter your Occupation"/> 
+            </label>
+            <br/>
+
+            Password :
+        <input type="password" class="form-control" placeholder="Enter your password"/>
+
+            <input type="submit" value="LOGIN" class="form-control btn bg-mycolor text-light mt-3"/>
+        </form>
+    </div>
+
+</div>
+{% endblock %}
